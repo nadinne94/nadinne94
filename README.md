@@ -7,7 +7,7 @@
   <a href="https://nadinne94.github.io/portfolio/curriculo/"><img alt="Currículo" src="https://img.shields.io/badge/Currículo-f2eee6?style=for-the-badge&labelColor=0c2022&color=0c2022" /></a>
   <a href="https://www.linkedin.com/in/nadinne-cavalcante/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-f2eee6?style=for-the-badge&labelColor=0c2022&color=0c2022" /></a>
   <a href="https://medium.com/@nadinne.cavalcante94"><img alt="Medium" src="https://img.shields.io/badge/Medium-f2eee6?style=for-the-badge&labelColor=0c2022&color=0c2022" /></a>
-  <a href="mailto:nadinnecavalcantesilva@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-f2eee6?style=for-the-badge&labelColor=0c2022&color=0c2022" /></a>
+  <a href="mailto:nadinnecavalcantesilva@proton.me"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-f2eee6?style=for-the-badge&labelColor=0c2022&color=0c2022" /></a>
 </p>
 
 Construo pipelines que levam o dado da fonte até a camada analítica, com arquitetura em camadas, modelagem dimensional, testes automatizados, CI/CD e documentação técnica.
